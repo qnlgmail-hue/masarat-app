@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>مسارات الوجهة الذكية — دليلك الذكي في تركيا</title>
+<meta name="description" content="مسارات الوجهة الذكية: دليل سفر ذكي لتركيا، يجمع لك الطيران والفنادق والأنشطة وشرائح eSIM والعبارات التركية في مكان واحد.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&family=Almarai:wght@300;400;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy-deep:#0D2A4A;
+    --navy:#183B63;
+    --cream:#F7F8FC;
+    --gold:#E7B832;
+    --green:#2E9D5B;
+    --teal:#1E7A6E;
+    --ink-soft:#6B7280;
+    --hairline:#EDEFF5;
+  }
+
+  *{box-sizing:border-box; margin:0; padding:0;}
+
+  html{scroll-behavior:smooth;}
+
+  body{
+    background:var(--cream);
+    color:var(--navy-deep);
+    font-family:'Almarai', sans-serif;
+    line-height:1.7;
+    overflow-x:hidden;
+  }
+
+  h1,h2,h3,.display{
+    font-family:'Cairo', sans-serif;
+    font-weight:900;
+    color:var(--navy-deep);
+  }
+
+  a{color:inherit; text-decoration:none;}
+
+  .wrap{max-width:1080px; margin:0 auto; padding:0 24px;}
+
+  /* ---------- NAV ---------- */
+  nav{
+    position:sticky; top:0; z-index:50;
+    background:rgba(247,248,252,0.86);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--hairline);
+  }
+  nav .wrap{
+    display:flex; align-items:center; justify-content:space-between;
+    padding-top:14px; padding-bottom:14px;
+  }
+  .brand{display:flex; align-items:center; gap:10px;}
+  .brand-mark{width:34px; height:34px; flex:none;}
+  .brand-name{font-family:'Cairo',sans-serif; font-weight:700; font-size:16px; color:var(--navy-deep);}
+  nav .cta-small{
+    background:var(--navy-deep); color:#fff; font-weight:700; font-size:13px;
+    padding:9px 18px; border-radius:999px;
+  }
+
+  /* ---------- HERO ---------- */
+  .hero{
+    position:relative;
+    background:radial-gradient(120% 140% at 15% -10%, #16406b 0%, var(--navy-deep) 55%, #081b30 100%);
+    color:#fff;
+    padding:96px 0 120px;
+    overflow:hidden;
+  }
+  .hero .wrap{position:relative; z-index:2; text-align:center;}
+
+  .compass-signature{
+    width:120px; height:120px; margin:0 auto 28px;
+    position:relative;
+  }
+  .compass-ring{
+    width:100%; height:100%; border-radius:50%;
+    border:2.5px solid rgba(231,184,50,0.55);
+    display:flex; align-items:center; justify-content:center;
+    animation:spin-slow 40s linear infinite;
+  }
+  .compass-needle{
+    width:2px; height:44px;
+    background:linear-gradient(to bottom, var(--gold) 0%, var(--gold) 48%, #fff 52%, #fff 100%);
+    border-radius:2px;
+  }
+  @keyframes spin-slow{ to{ transform:rotate(360deg); } }
+  @media (prefers-reduced-motion: reduce){
+    .compass-ring{ animation:none; }
+  }
+
+  .eyebrow{
+    display:inline-flex; align-items:center; gap:8px;
+    font-family:'Cairo',sans-serif; font-weight:700; font-size:12.5px;
+    color:var(--gold); letter-spacing:0.3px;
+    background:rgba(231,184,50,0.12);
+    border:1px solid rgba(231,184,50,0.3);
+    padding:6px 16px; border-radius:999px;
+    margin-bottom:22px;
+  }
+
+  .hero h1{
+    font-size:clamp(34px, 6vw, 58px);
+    line-height:1.15;
+    margin-bottom:14px;
+  }
+  .hero h1 span{color:var(--gold);}
+
+  .hero p.lead{
+    font-family:'Almarai', sans-serif;
+    font-size:clamp(15px,2.2vw,19px);
+    color:rgba(255,255,255,0.78);
+    max-width:560px;
+    margin:0 auto 36px;
+  }
+
+  .cta-row{display:flex; align-items:center; justify-content:center; gap:14px; flex-wrap:wrap;}
+
+  .btn-primary{
+    display:inline-flex; align-items:center; gap:10px;
+    background:var(--gold); color:var(--navy-deep);
+    font-family:'Cairo',sans-serif; font-weight:700; font-size:15px;
+    padding:15px 30px; border-radius:14px;
+    box-shadow:0 12px 24px -8px rgba(231,184,50,0.5);
+  }
+  .btn-ghost{
+    display:inline-flex; align-items:center; gap:8px;
+    border:1.5px solid rgba(255,255,255,0.35);
+    color:#fff; font-weight:700; font-size:14px;
+    padding:14px 26px; border-radius:14px;
+  }
+
+  .soon-badge{
+    margin-top:18px;
+    font-size:12.5px; color:rgba(255,255,255,0.55);
+  }
+
+  .hero-routes{
+    position:absolute; inset:0; z-index:1; opacity:0.35;
+  }
+
+  /* ---------- STRIP ---------- */
+  .trust-strip{
+    background:#fff; border-bottom:1px solid var(--hairline);
+    padding:20px 0;
+  }
+  .trust-strip .wrap{
+    display:flex; gap:36px; justify-content:center; flex-wrap:wrap;
+    font-family:'Cairo',sans-serif; font-weight:700; font-size:13px;
+    color:var(--ink-soft);
+  }
+  .trust-strip .item{display:flex; align-items:center; gap:8px;}
+  .trust-strip .dot{width:6px; height:6px; border-radius:50%; background:var(--green);}
+
+  /* ---------- FEATURES ---------- */
+  .section{padding:96px 0;}
+  .section-head{text-align:center; max-width:620px; margin:0 auto 56px;}
+  .section-head .eyebrow-dark{
+    font-family:'Cairo',sans-serif; font-weight:700; font-size:12.5px;
+    color:var(--teal); letter-spacing:0.4px; margin-bottom:14px; display:block;
+  }
+  .section-head h2{font-size:clamp(26px,4vw,36px); margin-bottom:14px;}
+  .section-head p{color:var(--ink-soft); font-size:15.5px;}
+
+  .feature-grid{
+    display:grid; grid-template-columns:repeat(auto-fit, minmax(220px,1fr));
+    gap:20px;
+  }
+  .feature-card{
+    background:#fff; border:1px solid var(--hairline); border-radius:20px;
+    padding:28px 24px; text-align:right;
+    transition:transform .25s ease, box-shadow .25s ease;
+  }
+  .feature-card:hover{transform:translateY(-4px); box-shadow:0 20px 40px -20px rgba(13,42,74,0.25);}
+  .feature-icon{
+    width:48px; height:48px; border-radius:14px;
+    display:flex; align-items:center; justify-content:center;
+    font-size:22px; margin-bottom:16px;
+  }
+  .feature-card h3{font-size:16.5px; margin-bottom:8px;}
+  .feature-card p{font-size:13.5px; color:var(--ink-soft);}
+
+  .ic-1{background:rgba(21,101,192,0.1); color:#1565C0;}
+  .ic-2{background:rgba(46,157,91,0.1); color:var(--green);}
+  .ic-3{background:rgba(123,31,162,0.1); color:#7B1FA2;}
+  .ic-4{background:rgba(231,184,50,0.15); color:#B8860B;}
+  .ic-5{background:rgba(30,122,110,0.12); color:var(--teal);}
+  .ic-6{background:rgba(198,40,40,0.1); color:#C62828;}
+
+  /* ---------- HOW ---------- */
+  .how{background:var(--navy-deep); color:#fff;}
+  .how .section-head p{color:rgba(255,255,255,0.65);}
+  .how .section-head .eyebrow-dark{color:var(--gold);}
+  .how .section-head h2{color:#fff;}
+
+  .how-row{
+    display:grid; grid-template-columns:repeat(3,1fr); gap:0;
+    position:relative;
+  }
+  .how-step{
+    padding:0 20px; text-align:center; position:relative;
+  }
+  .how-step .num{
+    font-family:'Cairo',sans-serif; font-weight:900; font-size:14px;
+    color:var(--gold); border:1.5px solid rgba(231,184,50,0.4);
+    width:36px; height:36px; border-radius:50%;
+    display:flex; align-items:center; justify-content:center;
+    margin:0 auto 18px;
+  }
+  .how-step h3{color:#fff; font-size:16px; margin-bottom:8px;}
+  .how-step p{color:rgba(255,255,255,0.6); font-size:13.5px;}
+
+  @media (max-width:720px){
+    .how-row{grid-template-columns:1fr; gap:36px;}
+  }
+
+  /* ---------- FOOTER ---------- */
+  footer{padding:56px 0 40px; border-top:1px solid var(--hairline);}
+  footer .wrap{
+    display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:20px;
+  }
+  footer .brand-name{font-size:14px;}
+  footer .foot-note{font-size:12.5px; color:var(--ink-soft);}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <div class="brand">
+      <svg class="brand-mark" viewBox="0 0 48 48" fill="none">
+        <circle cx="24" cy="24" r="21" stroke="#0D2A4A" stroke-width="2.5"/>
+        <path d="M24 10 L29 24 L24 38 L19 24 Z" fill="#E7B832"/>
+      </svg>
+      <span class="brand-name">مسارات الوجهة الذكية</span>
+    </div>
+    <a href="#soon" class="cta-small">قريبًا</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="compass-signature">
+      <div class="compass-ring">
+        <div class="compass-needle"></div>
+      </div>
+    </div>
+
+    <span class="eyebrow">🧭 دليلك الذكي في تركيا</span>
+
+    <h1>سفرتك لتركيا،<br><span>برسمها لك مسارات</span></h1>
+
+    <p class="lead">
+      تطبيق واحد يجمع لك الطيران والفنادق والأنشطة وشرائح الـ eSIM
+      والعبارات التركية الأساسية — عشان تخطّط رحلتك بثقة، من أول
+      لحظة تفكير للعودة بالسلامة.
+    </p>
+
+    <div class="cta-row">
+      <span class="btn-primary" id="soon">
+        قريبًا على Google Play
+      </span>
+      <a href="#features" class="btn-ghost">شوف وش نقدّم →</a>
+    </div>
+
+    <div class="soon-badge">التطبيق حاليًا بمرحلة الاختبار النهائي</div>
+  </div>
+</header>
+
+<div class="trust-strip">
+  <div class="wrap">
+    <div class="item"><span class="dot"></span> واجهة عربية بالكامل</div>
+    <div class="item"><span class="dot"></span> شركاء حجز موثوقون</div>
+    <div class="item"><span class="dot"></span> مبني خصيصًا لتركيا</div>
+  </div>
+</div>
+
+<section class="section" id="features">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow-dark">وش بالتطبيق</span>
+      <h2>كل احتياجات رحلتك، بمكان واحد</h2>
+      <p>من لحظة التفكير بالسفر لين رجوعك بالسلامة، مسارات معك خطوة بخطوة.</p>
+    </div>
+
+    <div class="feature-grid">
+      <div class="feature-card">
+        <div class="feature-icon ic-1">✈️</div>
+        <h3>الطيران</h3>
+        <p>قارني بين شركات الطيران المتاحة على رحلتك، واحجزي بثقة.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon ic-2">🏨</div>
+        <h3>الفنادق</h3>
+        <p>خيارات إقامة متنوعة تناسب ميزانيتك ووجهتك بتركيا.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon ic-3">🎟️</div>
+        <h3>الأنشطة والفعاليات</h3>
+        <p>جولات ومعالم وتجارب موثوقة، جاهزة تحجزينها بضغطة.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon ic-4">📶</div>
+        <h3>شريحة eSIM</h3>
+        <p>ابقي متصلة من أول لحظة نزول بدون البحث عن شريحة محلية.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon ic-5">💬</div>
+        <h3>عبارات تركية سريعة</h3>
+        <p>كلمات وجمل تساعدك بالمطعم والفندق والتاكسي والتسوق.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon ic-6">🧭</div>
+        <h3>مرشدك الذكي</h3>
+        <p>يرافقك بكل مرحلة من رحلتك، ويجاوب أسئلتك أول بأول.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section how">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow-dark">كيف تشتغل</span>
+      <h2>ثلاث خطوات، وربتك جاهزة</h2>
+    </div>
+
+    <div class="how-row">
+      <div class="how-step">
+        <div class="num">١</div>
+        <h3>حددي وجهتك</h3>
+        <p>اختاري مدينتك بتركيا، وتاريخ سفرك وعدد المسافرين.</p>
+      </div>
+      <div class="how-step">
+        <div class="num">٢</div>
+        <h3>قارني واختاري</h3>
+        <p>شوفي كل الخيارات المتاحة لك — طيران، فنادق، أنشطة.</p>
+      </div>
+      <div class="how-step">
+        <div class="num">٣</div>
+        <h3>احجزي وسافري</h3>
+        <p>أكملي حجزك مباشرة، ومسارات معك طول الرحلة.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <div class="brand-name" style="font-family:'Cairo',sans-serif; font-weight:700;">مسارات الوجهة الذكية</div>
+      <div class="foot-note">دليلك الذكي في تركيا</div>
+    </div>
+    <div class="foot-note">© 2026 مسارات الوجهة الذكية. جميع الحقوق محفوظة.</div>
+  </div>
+</footer>
+
+</body>
+</html>
